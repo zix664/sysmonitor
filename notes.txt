@@ -1,0 +1,2 @@
+cd ~/projects/sysmonitor
+source venv/bin/activate

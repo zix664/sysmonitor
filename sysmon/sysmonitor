@@ -1,0 +1,16 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="sysmon",
+    version="0.1",
+    packages=find_packages(),
+    install_requires=[
+        "psutil",
+    ],
+    entry_points={
+        "console_scripts": [
+            "sysmon=sysmon.cli:run",
+        ],
+    },
+)
+
