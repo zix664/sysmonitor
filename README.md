@@ -21,3 +21,14 @@ Clone the repository:
 ```bash
 git clone https://github.com/zix664/sysmonitor.git
 cd sysmonitor
+
+sudo pacman -S python-pipx ----in (Arch based system)
+
+sudo apt install pipx --------in (Deb based system)
+
+#for instalation
+pipx install .
+
+#for use 
+sysmon
+
