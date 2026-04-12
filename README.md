@@ -26,6 +26,8 @@ sudo pacman -S python-pipx ----in (Arch based system)
 
 sudo apt install pipx --------in (Deb based system)
 
+pipx ensurepath
+
 #for instalation
 pipx install .
 
